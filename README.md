@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Dimetri 👋
 
-<!--
-**dimetri-dev/dimetri-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-Year IT Software Development Student
+💻 Junior Developer focused on C#, Kotlin, SQL & Web Development
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* C#
+* Kotlin
+* SQL
+* HTML/CSS
+* JavaScript
+* Git/GitHub
+
+## Current Goal
+
+Looking for Internship / Junior Developer opportunities.
+
+## Projects
+
+Check my pinned repositories below.
+
+## Contact
+
+LinkedIn: Coming Soon
+Email: dimetri248@gmail.com
